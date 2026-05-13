@@ -5,6 +5,15 @@ fichas visuales, anatomia, habitats y comparacion entre animales.
 
 ![Interfaz principal](app-assets/mockups/interfaz_app_mar_especies.png)
 
+## Video tutorial
+
+En este video explicativo se muestra, paso a paso, como crear una app web
+educativa en 3D:
+
+[![Video tutorial: crear una app web educativa en 3D](https://img.youtube.com/vi/B39YWqSmwxI/hqdefault.jpg)](https://youtu.be/B39YWqSmwxI?si=qGOro4EKaPVqTLxh)
+
+[Ver video en YouTube](https://youtu.be/B39YWqSmwxI?si=qGOro4EKaPVqTLxh)
+
 ## Que incluye
 
 - Visor 3D interactivo para modelos `.glb`.
